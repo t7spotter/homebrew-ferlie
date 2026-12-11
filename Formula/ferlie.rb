@@ -1,28 +1,28 @@
 class Ferlie < Formula
   desc "A mouse-friendly terminal text editor"
   homepage "https://github.com/t7spotter/ferlie"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/t7spotter/ferlie/releases/download/v0.8.0/macos-arm64"
-      sha256 "02d0bd71aa001902b27935aba2197968eb6faef85dcf25f694f8954b621316c2"
+      url "https://github.com/t7spotter/ferlie/releases/download/v0.8.1/macos-arm64"
+      sha256 "04ef53243190d4883b6da5996a40637cf074cd10d642ea9e1782efeebd134bf5"
     end
     on_intel do
-      url "https://github.com/t7spotter/ferlie/releases/download/v0.8.0/macos-x86_64"
-      sha256 "366eabf380066feb3ed37b9da097a34fc6df32ee004a97e59c58c6a1d1139f2c"
+      url "https://github.com/t7spotter/ferlie/releases/download/v0.8.1/macos-x86_64"
+      sha256 "ff03d84b2895be802f667586075b1c539aa5c2f551b8a1d4be490e305a327537"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/t7spotter/ferlie/releases/download/v0.8.0/linux-arm64"
-      sha256 "ca12f91f034c950bfc5953505739b44992ecdc60d1ef2292032f62d413e24ec7"
+      url "https://github.com/t7spotter/ferlie/releases/download/v0.8.1/linux-arm64"
+      sha256 "2fe023da000d77c02ade18dbee5b1d4bfc458d10b5c19245167907baaccdc4c2"
     end
     on_intel do
-      url "https://github.com/t7spotter/ferlie/releases/download/v0.8.0/linux-x86_64"
-      sha256 "81803215b4a35ecdea1350b5e8fbf74f664b8cf0f2dc405aebdc3a56d0150c8b"
+      url "https://github.com/t7spotter/ferlie/releases/download/v0.8.1/linux-x86_64"
+      sha256 "5f0bcbc1928867f6dc9dd84a6ea2a3f9a00c545cd3f2e89957897cbbe92cf892"
     end
   end
 
